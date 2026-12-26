@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Content Studio: a writing tool by Ahmed Ali</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#faf6ee;--card:#fffdf8;--ink:#1d1b16;--soft:#6a655a;--line:#e4dccb;--mark:#c2410c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+a{color:inherit}
+header,footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 0;font-size:15px}
+header strong{font:600 20px Fraunces,Georgia,serif}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:56px 0 80px}
+h1{font:600 clamp(36px,5.2vw,58px)/1.08 Fraunces,Georgia,serif;letter-spacing:-.01em;margin-bottom:20px}
+h2{font:600 30px/1.2 Fraunces,Georgia,serif;margin-bottom:24px}
+p.lead{color:var(--soft);font-size:19px;max-width:46ch}
+.actions{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:32px}
+.button{background:var(--mark);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:6px}
+.sheet{background:var(--card);border:1px solid var(--line);padding:32px;box-shadow:8px 8px 0 var(--line);font:400 17px/1.7 Fraunces,Georgia,serif}
+.sheet small{display:block;font:500 13px Inter,sans-serif;color:var(--soft);border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}
+.cursor{display:inline-block;width:2px;height:1.1em;background:var(--mark);vertical-align:text-bottom;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.cursor{animation:none}}
+section.block{border-top:1px solid var(--line);padding:56px 0}
+.list{list-style:none}
+.list li{display:grid;grid-template-columns:220px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.list b{font:600 19px Fraunces,Georgia,serif}
+.list span{color:var(--soft)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:32px 0 56px}.list li{grid-template-columns:1fr;gap:4px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><strong>Content Studio</strong><a href="https://github.com/AhmedAli52/ai-content-studio">Source on GitHub</a></header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Get a first draft, then make it yours.</h1>
+        <p class="lead">I built one place for six everyday writing jobs. Say what you need, pick a tone, and watch the draft arrive word by word.</p>
+        <div class="actions"><a class="button" href="./app.html">Open the app</a><span>No sign-up.</span></div>
+      </div>
+      <div class="sheet" aria-label="Illustration of a draft being written">
+        <small>Email · Follow-up · Friendly</small>
+        Hi Sam,<br><br>Thanks for your time on Tuesday. You asked how long setup takes, so I wrote down the three steps<span class="cursor"></span>
+      </div>
+    </div>
+
+    <section class="block">
+      <h2>What you can write</h2>
+      <ul class="list">
+        <li><b>AI Writer</b><span>Articles, essays, reports and scripts.</span></li>
+        <li><b>Social Media</b><span>Posts for LinkedIn, X, Instagram and more.</span></li>
+        <li><b>SEO Optimizer</b><span>Titles, descriptions, keywords and outlines.</span></li>
+        <li><b>Email Copywriter</b><span>Outreach, follow-ups and newsletters.</span></li>
+        <li><b>Blog Writer</b><span>A full post with headings.</span></li>
+        <li><b>Content Enhancer</b><span>Paste your text and tighten it.</span></li>
+      </ul>
+    </section>
+
+    <section class="block">
+      <h2>How I built it</h2>
+      <ul class="list">
+        <li><b>Your own key</b><span>This version has no server. Paste your own Gemini key and it goes only to Google. It is forgotten when you close the tab.</span></li>
+        <li><b>Streaming</b><span>The answer is read piece by piece from Gemini, so you see it as it is written.</span></li>
+        <li><b>Demo mode</b><span>Without a key you can still try every tool with a sample reply.</span></li>
+        <li><b>Stack</b><span>React and Vite, hosted on GitHub Pages.</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><span>Built by Ahmed Ali</span><a href="https://github.com/AhmedAli52">github.com/AhmedAli52</a></footer>
+</div>
+</body>
+</html>
